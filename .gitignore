@@ -1,0 +1,16 @@
+# Virtual environment
+backend/venv/
+backend/.env
+**/__pycache__/
+**/*.pyc
+
+# Node dependencies & build files
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
